@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Shooter Web App Prototype</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div><strong>Mission:</strong> <span id="missionName">Desert Contact</span></div>
+      <div><strong>Health:</strong> <span id="health">100</span></div>
+      <div><strong>Bandages:</strong> <span id="bandages">3</span></div>
+      <div><strong>Chestplate:</strong> <span id="armor">100</span></div>
+      <div><strong>Enemies Left:</strong> <span id="enemiesLeft">0</span></div>
+      <div class="hint">WASD + Mus · Klik for at skyde · B bandage · G granat · R restart</div>
+    </div>
+
+    <div id="menu" class="overlay visible">
+      <h1>3D Shooter (Web Prototype)</h1>
+      <p>Singleplayer FPS med 3 missioner, avanceret AI-light, hitbox shooting og checkpoints.</p>
+      <button id="startBtn">Start Mission</button>
+      <button id="nextMissionBtn">Skift Mission</button>
+    </div>
+
+    <div id="message" class="overlay"></div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
